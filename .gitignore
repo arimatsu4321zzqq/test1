@@ -1,0 +1,21 @@
+# Claude Code - local/personal files (do not commit)
+.claude/settings.local.json
+.claude/agent-memory-local/
+CLAUDE.local.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/settings.json
+.idea/
+
+# Node.js (uncomment when tech stack is decided)
+# node_modules/
+# .env
+# .env.local
+# .env.*.local
